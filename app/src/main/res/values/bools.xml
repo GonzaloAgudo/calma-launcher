@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Apagado de momento: Calma se usa como app normal mientras se pule.
+        Ponerlo a true para que vuelva a ser launcher (y a ponerse encima del inicio de Xiaomi).
+    -->
+    <bool name="launcher_enabled">false</bool>
+</resources>

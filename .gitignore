@@ -1,0 +1,18 @@
+# Gradle / Kotlin
+.gradle/
+.kotlin/
+build/
+app/build/
+
+# Rutas locales (SDK) y del IDE
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+
+# APKs y claves
+*.apk
+*.aab
+*.jks
+*.keystore

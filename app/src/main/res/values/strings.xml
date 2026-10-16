@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Calma</string>
+    <string name="gestures_label">Gestos de Calma</string>
+    <string name="gestures_description">Navegación por gestos para usar Calma como launcher en HyperOS: desliza desde abajo para ir al inicio (mantén para recientes, de lado para la app anterior) y desde los bordes para volver atrás. No lee el contenido de la pantalla; solo sabe qué app está abierta para cambiar a la anterior.</string>
+</resources>
